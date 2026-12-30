@@ -1,0 +1,25 @@
+name: Feature Request (Spec-Driven)
+description: Propose a new feature governed by GitHub Spec Kit
+labels: ["enhancement", "needs-spec"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired Outcome
+      description: Describe the user-visible outcome (no implementation details yet).
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: "- [ ] Given ..., when ..., then ..."
+    validations:
+      required: true
+  - type: textarea
+    id: non-goals
+    attributes:
+      label: Non-Goals
+      placeholder: "- Will not alter existing invoice data schema"
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+name: Bug Report
+description: Report a defect with reproduction steps
+labels: ["bug"]
+body:
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction Steps
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
+  - type: input
+    id: viewport
+    attributes:
+      label: Viewport / Browser
+      placeholder: "Desktop 1440x900 / Mobile 390x844 - Chromium"
